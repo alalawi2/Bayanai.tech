@@ -501,3 +501,17 @@ footer { padding: 50px 6% 30px max(10.5%, 85px); }
   html { scroll-behavior: auto; }
   *, *:before, *:after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* App links are at the top of each chapter, before the public screenshots. */
+.product-actions { margin-top: 16px; }
+.product-cta { min-height: 44px; }
+.product-secondary { min-height: 44px; display: inline-flex; align-items: center; padding: 5px 0; }
+.product-preview { margin: 0; min-width: 0; }
+.product-preview a { display: block; border: 1px solid #dfe5e8; border-radius: 16px; overflow: hidden; background: #eef3f5; }
+.product-preview img { display: block; width: 100%; height: auto; }
+.product-preview figcaption { color: #526776; font-size: 13px; margin: 9px 0 0; }
+@media (max-width: 760px), ((max-width: 1100px) and (orientation: portrait)) {
+  .product-preview { order: 2; padding: 0 24px; }
+  .product-actions { gap: 8px 14px; }
+  .product-cta { width: 100%; justify-content: center; }
+}
